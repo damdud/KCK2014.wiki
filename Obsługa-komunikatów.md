@@ -1,0 +1,7 @@
+
+Użytkownik komunikuje się z inspektorem za pomocą komend tekstowych wpisywanych w wyznaczonym do tego polu tekstowym. Staraliśmy się zapewnić obsługę możliwie jak największej liczby słów kluczowych, do każdej akcji przypisaliśmy słowa kluczowe oraz możliwie maksymalną   liczbę ich synonimów. Bazę obsługiwanych słów rozszerzaliśmy stopniowo w miarę rozwoju projektu, zasięgając opinii u osób z grupy ćwiczeniowej. 
+	
+Zastosowaliśmy zaawansowaną obsługę zdań złożonych, czyli takich które przekazują więcej niż jedno polecenie. Zaimplementowaliśmy obsługę dwóch rodzajów poleceń którą można dowolnie stosować zarówno ilościowo jak i pozycyjnie w danym zdaniu. Najpierw weryfikujemy z ilu poleceń składa się zdanie, polecenia w zdaniu rozdzielane są spójnikami(i, oraz, potem etc). Następnie każde polecenie jest sprawdzane pod względem długości. W naszym projekcie rozpatrujemy polecenia 2 i 3 wyrazowe. Polecenia 2 wyrazowe są to polecenia które obsługują podgląd dowodów, natomiast polecenia 3 wyrazowe odpowiadają za poruszanie się inspektora.
+Polecenia 3 wyrazowe przed wykonaniem są weryfikowane pod względem możliwości wykonania na danej lokacji.
+	
+Obsługa języka naturalnego została przez nas zbudowana tak, by na poziomie developerskim dawała nieograniczone możliwości edycji słów kluczowych jak i bezproblemowej modyfikacji i rozbudowy silnika obsługi języka naturalnego. 
