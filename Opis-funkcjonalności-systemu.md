@@ -1,4 +1,5 @@
 	Zdjęcie poniżej pokazuje wygląd programu. Aplikacja uruchomi się w trybie pełnoekranowym w wybranej przez użytkownika rozdzielczości ekranu. Środek ekranu zajmuje plansza, na której porusza się bohater, lewą stronę zajmuje tabela która przedstawia listę dowodów odnalezioną przez inspektora. Przy dolnej krawędzi ekranu znajduje się natomiast pole tekstowe w którym należy wpisywać komendy. Grę zaczynamy na planszy która symbolizuje mapę świata, w którym żyje bohater. W tym widoku, przy każdej lokacji, do której może udać się isnpektor widnieje jej nazwa, by ułatwić użytkownikowi wpisanie prawidłowego polecenia.
+
 ![](http://gyazo.com/735d440970ffa2ab59999a572b968057)
 
 W grze występują następujące lokacje:
